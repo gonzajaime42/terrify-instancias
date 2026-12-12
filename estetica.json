@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "colores": {
+    "acento": "#cbac10",
+    "fondo": "#460101",
+    "lateral": "#341d13",
+    "tarjeta": "#040101",
+    "texto": "#e1ff00"
+  },
+  "fondo": {
+    "tipo": "ninguno",
+    "url": ""
+  },
+  "tarjetas": {}
+}
