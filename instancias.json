@@ -1,0 +1,11 @@
+{
+  "instancias": [
+    {
+      "id": "hola",
+      "nombre": "hola",
+      "mc": "1.8",
+      "loader": "vanilla",
+      "loaderVersion": ""
+    }
+  ]
+}
