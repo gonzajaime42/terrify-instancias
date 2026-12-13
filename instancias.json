@@ -5,7 +5,13 @@
       "nombre": "hola",
       "mc": "1.8",
       "loader": "vanilla",
-      "loaderVersion": ""
+      "loaderVersion": "",
+      "permitidos": [
+        {
+          "nick": "Gonchuuuu",
+          "uuid": "83a7d89eba30463c878488998b3ccd7f"
+        }
+      ]
     }
   ]
 }
