@@ -11,5 +11,9 @@
     "tipo": "ninguno",
     "url": ""
   },
-  "tarjetas": {}
+  "tarjetas": {
+    "retogulag-extremo": {
+      "imagen": "https://github.com/gonzajaime42/terrify-instancias/releases/download/estetica/320e944815359d38837cde5c7ba5c444030ee56b.webp"
+    }
+  }
 }
