@@ -1,3 +1,11 @@
 {
-  "instancias": []
+  "instancias": [
+    {
+      "id": "retogulag-extremo",
+      "nombre": "retogulag extremo",
+      "mc": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "0.20.1"
+    }
+  ]
 }
