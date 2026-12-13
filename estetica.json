@@ -1,11 +1,11 @@
 {
   "version": 1,
   "colores": {
-    "acento": "#cbac10",
+    "acento": "#ffd500",
     "fondo": "#000000",
     "lateral": "#420000",
     "tarjeta": "#040101",
-    "texto": "#e1ff00"
+    "texto": "#c6e000"
   },
   "fondo": {
     "tipo": "ninguno",
