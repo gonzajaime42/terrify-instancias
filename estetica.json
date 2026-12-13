@@ -2,8 +2,8 @@
   "version": 1,
   "colores": {
     "acento": "#cbac10",
-    "fondo": "#460101",
-    "lateral": "#341d13",
+    "fondo": "#000000",
+    "lateral": "#420000",
     "tarjeta": "#040101",
     "texto": "#e1ff00"
   },
