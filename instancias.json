@@ -1,13 +1,6 @@
 {
   "instancias": [
     {
-      "id": "retogulag-extremo",
-      "nombre": "retogulag extremo",
-      "mc": "1.21.1",
-      "loader": "fabric",
-      "loaderVersion": "0.20.1"
-    },
-    {
       "id": "retogulag-el-ultimo-legado-roleplay",
       "nombre": "RETOGULAG: EL ULTIMO LEGADO (ROLEPLAY)",
       "mc": "1.20.1",
