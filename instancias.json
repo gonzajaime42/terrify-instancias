@@ -1,13 +1,6 @@
 {
   "instancias": [
     {
-      "id": "retogulag-el-ultimo-legado-roleplay",
-      "nombre": "RETOGULAG: EL ULTIMO LEGADO (ROLEPLAY)",
-      "mc": "1.20.1",
-      "loader": "forge",
-      "loaderVersion": "47.4.28"
-    },
-    {
       "id": "retogulag-el-ultimo-legado",
       "nombre": "RETOGULAG EL ULTIMO LEGADO",
       "mc": "1.20.1",
