@@ -4,8 +4,8 @@
   "mc": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
-  "version": 2,
-  "actualizada": "2026-12-29T05:43:20.221Z",
+  "version": 3,
+  "actualizada": "2026-12-29T05:44:35.776Z",
   "archivos": [
     {
       "ruta": "mods/apexcore-1.20.1-10.0.0.jar",
@@ -223,6 +223,174 @@
       "tam": 5825402,
       "modo": "siempre",
       "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/9c52765ca56f917ef8cbafc20e9a4f45c346508f.jar"
+    },
+    {
+      "ruta": "config/cfm-client.toml",
+      "sha1": "3eb32f3a010bb235fd71edb17fc9943df5340f7a",
+      "tam": 190,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/3eb32f3a010bb235fd71edb17fc9943df5340f7a.toml"
+    },
+    {
+      "ruta": "config/cfm-common.toml",
+      "sha1": "cd0fd1108e7eb08a1b1f4fce9f7dde7042548783",
+      "tam": 259,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/cd0fd1108e7eb08a1b1f4fce9f7dde7042548783.toml"
+    },
+    {
+      "ruta": "config/cpm.json",
+      "sha1": "16689be17126c0a888a173ddc2e19e6e2c9819b2",
+      "tam": 246,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/16689be17126c0a888a173ddc2e19e6e2c9819b2.json"
+    },
+    {
+      "ruta": "config/effortlessbuilding-client.toml",
+      "sha1": "0f4db352da4e05b224dbdccabeb1e97346ec5f97",
+      "tam": 617,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/0f4db352da4e05b224dbdccabeb1e97346ec5f97.toml"
+    },
+    {
+      "ruta": "config/effortlessbuilding-common.toml",
+      "sha1": "51e6b689c5c9ac18f05a9f6c7f8a0053e584f2b1",
+      "tam": 1833,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/51e6b689c5c9ac18f05a9f6c7f8a0053e584f2b1.toml"
+    },
+    {
+      "ruta": "config/emotecraft.json",
+      "sha1": "c4cd940de7d133f9afa886032ac91afcccf1d324",
+      "tam": 977,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/c4cd940de7d133f9afa886032ac91afcccf1d324.json"
+    },
+    {
+      "ruta": "config/emotecraft_emote_map.json",
+      "sha1": "be63473ca7f8286a8827f2e151fff6ce4016ff4d",
+      "tam": 117,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/be63473ca7f8286a8827f2e151fff6ce4016ff4d.json"
+    },
+    {
+      "ruta": "config/explosiveenhancement.toml",
+      "sha1": "0342edea5287adb4a7fff8e9a002e7f98007d27d",
+      "tam": 2150,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/0342edea5287adb4a7fff8e9a002e7f98007d27d.toml"
+    },
+    {
+      "ruta": "config/ferritecore-mixin.toml",
+      "sha1": "835e1806ffffd14d2e92d34383fcc3d843b71d87",
+      "tam": 1516,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/835e1806ffffd14d2e92d34383fcc3d843b71d87.toml"
+    },
+    {
+      "ruta": "config/flywheel-client.toml",
+      "sha1": "1bc4ce1b798017b809dda1695bcc74129e68a6ba",
+      "tam": 622,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/1bc4ce1b798017b809dda1695bcc74129e68a6ba.toml"
+    },
+    {
+      "ruta": "config/fml.toml",
+      "sha1": "022691ee80abf0d0ce8fcfefc65bae2cc6e29a5a",
+      "tam": 1147,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/022691ee80abf0d0ce8fcfefc65bae2cc6e29a5a.toml"
+    },
+    {
+      "ruta": "config/fogata_revivir-common.toml",
+      "sha1": "1ee7f98a5c736370178e852ba8f76e2c4ecef67a",
+      "tam": 620,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/1ee7f98a5c736370178e852ba8f76e2c4ecef67a.toml"
+    },
+    {
+      "ruta": "config/forge-client.toml",
+      "sha1": "55e80f51f0c9cf66de1f95c4d775b24dc59627a1",
+      "tam": 1628,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/55e80f51f0c9cf66de1f95c4d775b24dc59627a1.toml"
+    },
+    {
+      "ruta": "config/more_owleaf_deaths.json",
+      "sha1": "f823e442da703a6a4ea526c50f7601629a5a168e",
+      "tam": 266,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/f823e442da703a6a4ea526c50f7601629a5a168e.json"
+    },
+    {
+      "ruta": "config/more_owleaf-common.toml",
+      "sha1": "9597307e9be88485c1f7bd3ff5ff8ef7cde14701",
+      "tam": 1001,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/9597307e9be88485c1f7bd3ff5ff8ef7cde14701.toml"
+    },
+    {
+      "ruta": "config/ponder-client.toml",
+      "sha1": "0b19ea00344a54de06114aa1a0f1d4bec95782d1",
+      "tam": 619,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/0b19ea00344a54de06114aa1a0f1d4bec95782d1.toml"
+    },
+    {
+      "ruta": "config/ruleta_cliente.json",
+      "sha1": "dc15b43b20bf4850471116cec3c1e0c99562ed6b",
+      "tam": 222,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/dc15b43b20bf4850471116cec3c1e0c99562ed6b.json"
+    },
+    {
+      "ruta": "config/saturn-optimizations.toml",
+      "sha1": "17fb4fe9d04bcbe01b3a569885c510bf5168cc7e",
+      "tam": 445,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/17fb4fe9d04bcbe01b3a569885c510bf5168cc7e.toml"
+    },
+    {
+      "ruta": "config/skinlayers.json",
+      "sha1": "9552e0366319f47881639dbcb36713bbfad98a58",
+      "tam": 497,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/9552e0366319f47881639dbcb36713bbfad98a58.json"
+    },
+    {
+      "ruta": "config/smoothboot.json",
+      "sha1": "cef73a81f1776fbc3a5e68d59ec32c205fcad624",
+      "tam": 197,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/cef73a81f1776fbc3a5e68d59ec32c205fcad624.json"
+    },
+    {
+      "ruta": "config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "tam": 97,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/8b50cd4b9956dc3443acd38e47f80e23ff7712f5.json"
+    },
+    {
+      "ruta": "config/trender.json",
+      "sha1": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76",
+      "tam": 44,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/8b2dd1fd2ca9c7dc83354cd2c649c486864cea76.json"
+    },
+    {
+      "ruta": "config/vanillabackport-client.toml",
+      "sha1": "fe7a06e868df6f83f3b60cbfc98070d3f7429a51",
+      "tam": 1955,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/fe7a06e868df6f83f3b60cbfc98070d3f7429a51.toml"
+    },
+    {
+      "ruta": "config/vanillabackport-common.toml",
+      "sha1": "47f5b84a22df9e2be8e526aac869370c37e11336",
+      "tam": 5691,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/47f5b84a22df9e2be8e526aac869370c37e11336.toml"
     }
   ]
 }
