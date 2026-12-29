@@ -4,7 +4,225 @@
   "mc": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
-  "version": 1,
-  "actualizada": "2026-12-29T05:19:07.575Z",
-  "archivos": []
+  "version": 2,
+  "actualizada": "2026-12-29T05:43:20.221Z",
+  "archivos": [
+    {
+      "ruta": "mods/apexcore-1.20.1-10.0.0.jar",
+      "sha1": "3b99cb7fb629a8530922b47df07eaca29cc79343",
+      "tam": 556266,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/3b99cb7fb629a8530922b47df07eaca29cc79343.jar"
+    },
+    {
+      "ruta": "mods/athena-forge-1.20.1-3.1.2.jar",
+      "sha1": "2acee24454af859988a691f0506271a465f68f7b",
+      "tam": 91808,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/2acee24454af859988a691f0506271a465f68f7b.jar"
+    },
+    {
+      "ruta": "mods/cfm-forge-1.20.1-7.0.0-pre36.jar",
+      "sha1": "66d0ac56f3f6f1efbd6ed7b3cb4a48824d0585c0",
+      "tam": 2613393,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/66d0ac56f3f6f1efbd6ed7b3cb4a48824d0585c0.jar"
+    },
+    {
+      "ruta": "mods/chipped-forge-1.20.1-3.0.7.jar",
+      "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499",
+      "tam": 15060263,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/25ee2a0846059d8f21d28b94b7e0229b60cb5499.jar"
+    },
+    {
+      "ruta": "mods/create_chipped-1.1.0-forge-1.20.1.jar",
+      "sha1": "f8a182a039747868065f241ae055b58bc8a0477a",
+      "tam": 2514705,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/f8a182a039747868065f241ae055b58bc8a0477a.jar"
+    },
+    {
+      "ruta": "mods/customlights-forge-1.20.1-1.0.2.jar",
+      "sha1": "a5d9dcc4647648b453b5094c0f2c5007c23dfac4",
+      "tam": 649943,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/a5d9dcc4647648b453b5094c0f2c5007c23dfac4.jar"
+    },
+    {
+      "ruta": "mods/CustomPlayerModels-1.20-0.6.27a.jar",
+      "sha1": "4652dee093c796799756f5f6c89314c6d601ae65",
+      "tam": 2805930,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/4652dee093c796799756f5f6c89314c6d601ae65.jar"
+    },
+    {
+      "ruta": "mods/DEDsafio4RuletaFanProject-1.1.0.jar",
+      "sha1": "0a9258ed9b884c2ad491bc45af21b67782558158",
+      "tam": 61338306,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/0a9258ed9b884c2ad491bc45af21b67782558158.jar"
+    },
+    {
+      "ruta": "mods/effortlessbuilding-1.20.1-3.11.jar",
+      "sha1": "8009529f3c3baf1db92049dfffd81ba5813bf829",
+      "tam": 2326090,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/8009529f3c3baf1db92049dfffd81ba5813bf829.jar"
+    },
+    {
+      "ruta": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "sha1": "fcff067375cfe917cbf235218f49ceb58e598a5c",
+      "tam": 680255,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/fcff067375cfe917cbf235218f49ceb58e598a5c.jar"
+    },
+    {
+      "ruta": "mods/explosiveenhancement-1.2.0.jar",
+      "sha1": "35cf80849ac4b19416cadc12cf10de34295e51f5",
+      "tam": 97476,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/35cf80849ac4b19416cadc12cf10de34295e51f5.jar"
+    },
+    {
+      "ruta": "mods/fancymenu_forge_3.11.2_MC_1.20.1.jar",
+      "sha1": "ab8bbfc5bb7a00284984af02c0c6bb67320de737",
+      "tam": 38146862,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/ab8bbfc5bb7a00284984af02c0c6bb67320de737.jar"
+    },
+    {
+      "ruta": "mods/fantasyfurniture-1.20.1-9.0.0.jar",
+      "sha1": "85b51d883025413c89ce52ae5e9a7071bc4e53a3",
+      "tam": 3202951,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/85b51d883025413c89ce52ae5e9a7071bc4e53a3.jar"
+    },
+    {
+      "ruta": "mods/ferritecore-6.0.1-forge.jar",
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+      "tam": 123034,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/417fb6ce8f52abf40bd9d0390371790f9576f8ba.jar"
+    },
+    {
+      "ruta": "mods/fogata_revivir-1.0.0.jar",
+      "sha1": "d5d9d178cf7080b021367137ee31b6bba3c970e4",
+      "tam": 195177,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/d5d9d178cf7080b021367137ee31b6bba3c970e4.jar"
+    },
+    {
+      "ruta": "mods/framework-forge-1.20.1-0.8.0.jar",
+      "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
+      "tam": 383868,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/27347879f8760a7bc0b4bd71977abc50e498811c.jar"
+    },
+    {
+      "ruta": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+      "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+      "tam": 1038209,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/81982cc287f80ffabb2fd36d22cc95e4255c739d.jar"
+    },
+    {
+      "ruta": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "sha1": "2019d821bed9071daabed43979433a5473ceee49",
+      "tam": 625185,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/2019d821bed9071daabed43979433a5473ceee49.jar"
+    },
+    {
+      "ruta": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "sha1": "e0942d396a70c09038e6c2e5e1da6505178249b8",
+      "tam": 37178,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/e0942d396a70c09038e6c2e5e1da6505178249b8.jar"
+    },
+    {
+      "ruta": "mods/mezz_config-1.20.1-forge-0.6.3 (1).jar",
+      "sha1": "42f76614ca32312c02293124649acdf61ffde151",
+      "tam": 345949,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/42f76614ca32312c02293124649acdf61ffde151.jar"
+    },
+    {
+      "ruta": "mods/modminds-1_0_7-forge-1_20_1-patched.jar",
+      "sha1": "80d7fadab4a07039a6994c14311228cf228657b6",
+      "tam": 6438744,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/80d7fadab4a07039a6994c14311228cf228657b6.jar"
+    },
+    {
+      "ruta": "mods/more_owleaf-1.3.7 (1).jar",
+      "sha1": "4d88a1dfca02eebe0dfdd35e40c33a5f7b16b19a",
+      "tam": 566556,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/4d88a1dfca02eebe0dfdd35e40c33a5f7b16b19a.jar"
+    },
+    {
+      "ruta": "mods/Platform-forge-1.20.1-1.4.2.jar",
+      "sha1": "877808377db94106517625b7831f537f07e53b5d",
+      "tam": 1197800,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/877808377db94106517625b7831f537f07e53b5d.jar"
+    },
+    {
+      "ruta": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+      "tam": 181437,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/16808f94a41d45d8e986b4e4ea6b02ba57fa058a.jar"
+    },
+    {
+      "ruta": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+      "tam": 432753,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/6fc590a7c56a720fec57e290cbb0a106efbb3ffa.jar"
+    },
+    {
+      "ruta": "mods/rhino-forge-2001.2.3-build.10.jar",
+      "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+      "tam": 1798244,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1.jar"
+    },
+    {
+      "ruta": "mods/saturn-mc1.20.1-0.1.3.jar",
+      "sha1": "ad93f99d46714c46aaa6a4409aeca506e9fcac99",
+      "tam": 92319,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/ad93f99d46714c46aaa6a4409aeca506e9fcac99.jar"
+    },
+    {
+      "ruta": "mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
+      "sha1": "c4e288fe487d15404be1584b5922e16bcec1d169",
+      "tam": 2097005,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/c4e288fe487d15404be1584b5922e16bcec1d169.jar"
+    },
+    {
+      "ruta": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+      "sha1": "3fd79132dba444bd109b5de4ad75dee06a48e130",
+      "tam": 41044,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/3fd79132dba444bd109b5de4ad75dee06a48e130.jar"
+    },
+    {
+      "ruta": "mods/VanillaBackport-forge-1.20.1-1.2.2.jar",
+      "sha1": "122ce6162aa86d15234a20543537fb3e140096b4",
+      "tam": 65155299,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/122ce6162aa86d15234a20543537fb3e140096b4.jar"
+    },
+    {
+      "ruta": "mods/worldedit-mod-7.2.15.jar",
+      "sha1": "9c52765ca56f917ef8cbafc20e9a4f45c346508f",
+      "tam": 5825402,
+      "modo": "siempre",
+      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado-rp/9c52765ca56f917ef8cbafc20e9a4f45c346508f.jar"
+    }
+  ]
 }
