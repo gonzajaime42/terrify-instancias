@@ -4,8 +4,8 @@
   "mc": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
-  "version": 6,
-  "actualizada": "2026-12-29T05:09:19.455Z",
+  "version": 7,
+  "actualizada": "2026-12-29T05:09:43.768Z",
   "archivos": [
     {
       "ruta": "config/fancymenu/assets/pantallaguardianes.gif",
@@ -118,12 +118,6 @@
       "id": "paq-ed0487ad0223212d694ec7b8a1c6bf1c9497a6a6.zip",
       "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado/paq-ed0487ad0223212d694ec7b8a1c6bf1c9497a6a6.zip",
       "archivos": [
-        {
-          "ruta": "TLauncherAdditional.json",
-          "sha1": "1eaf4139f06fd3a6425b42d519fd6baed22d1260",
-          "tam": 57368,
-          "modo": "siempre"
-        },
         {
           "ruta": "options.txt",
           "sha1": "ad08f0cc17229e604904bdf4aa05f7fe981c6d12",
