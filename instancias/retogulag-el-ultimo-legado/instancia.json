@@ -4,8 +4,8 @@
   "mc": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
-  "version": 5,
-  "actualizada": "2026-12-29T05:09:17.249Z",
+  "version": 6,
+  "actualizada": "2026-12-29T05:09:19.455Z",
   "archivos": [
     {
       "ruta": "config/fancymenu/assets/pantallaguardianes.gif",
@@ -129,12 +129,6 @@
           "sha1": "ad08f0cc17229e604904bdf4aa05f7fe981c6d12",
           "tam": 5433,
           "modo": "si-no-existe"
-        },
-        {
-          "ruta": "retogu.json",
-          "sha1": "e0ed4e76974468e23b07058c121a597df9933548",
-          "tam": 60966,
-          "modo": "siempre"
         },
         {
           "ruta": "servers.dat",
