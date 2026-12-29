@@ -4,8 +4,8 @@
   "mc": "1.20.1",
   "loader": "forge",
   "loaderVersion": "47.4.28",
-  "version": 2,
-  "actualizada": "2026-12-26T10:18:45.932Z",
+  "version": 3,
+  "actualizada": "2026-12-29T05:08:52.095Z",
   "archivos": [
     {
       "ruta": "config/fancymenu/assets/pantallaguardianes.gif",
@@ -62,13 +62,6 @@
       "tam": 2514705,
       "modo": "siempre",
       "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado/f8a182a039747868065f241ae055b58bc8a0477a.jar"
-    },
-    {
-      "ruta": "mods/customgear-1.0.0.jar.tlauncherdownload",
-      "sha1": "73b1f5b9cf3810860ba67850957b8b63e6cee4ca",
-      "tam": 45288963,
-      "modo": "siempre",
-      "url": "https://github.com/gonzajaime42/terrify-instancias/releases/download/retogulag-el-ultimo-legado/73b1f5b9cf3810860ba67850957b8b63e6cee4ca.tlauncherd"
     },
     {
       "ruta": "mods/effortlessbuilding-1.20.1-3.11.jar",
